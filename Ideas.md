@@ -1,6 +1,6 @@
 # Ideas for the project
 ### Ideas we liked
-* Application that finds out if a person has a mask or not, and can give alerts if a certain percentage doesn't wear masks (we start from photos and later maybe video)
+* Face mask detection- Identify percentage of people with/without masks and alert the store owner above a certain threshold
 * Application that identifies number of eggs on shelves with a camera images to indicate if there's gonna be a shortage
 ### Other ideas
 * Application for volunteers who can shop for people in a high risk group, to see where they live, what they need and to connect between them
