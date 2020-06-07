@@ -1,5 +1,5 @@
-# Main Ideas
-### Ideas we liked
+# Ideas
+### Main Ideas
 * Face mask detection- Identify percentage of people with/without masks and alert the store owner above a certain threshold
 * Application that identifies number of eggs on shelves with a camera images to indicate if there's gonna be a shortage
 ### Other ideas
